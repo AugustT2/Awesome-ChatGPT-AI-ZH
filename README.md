@@ -115,6 +115,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用ChatGPT。我�
       - [GPT 驱动的代码编辑器: Cursor](#gpt-驱动的代码编辑器-cursor)
       - [帮你生成完整 Github README](#帮你生成完整-github-readme)
       - [智能测试： codium](#智能测试-codium)
+      - [有记忆的自然语言测试：agent-qa](#有记忆的自然语言测试agent-qa)
       - [shell 中使用 ChatGPT](#shell-中使用-chatgpt)
       - [GitHub 官方出品新一代代码编辑器：copilot-x](#github-官方出品新一代代码编辑器copilot-x)
       - [一键免费部署你的私人 ChatGPT 网页应用: ChatGPT-Next-Web](#一键免费部署你的私人-chatgpt-网页应用-chatgpt-next-web)
@@ -727,6 +728,10 @@ GPT-4 驱动的一款强大代码编辑器，可以辅助程序员进行日常�
 CodiumAI这个项目构建了一个名为TestGPT的语言模型，是一个专注于软件测试方面的AI，用它通过对话式来生成代码分析、测试计划和测试代码。目前有vscode和jetbrains的插件可供使用。
 
 ![codium](imgs/codium_chatgpt.jpg)
+
+#### [有记忆的自然语言测试：agent-qa](https://vostride.com)
+
+用自然语言测试 Web、Android 和 iOS 应用，持久记忆引擎复用测试经验，自我改进经验证后才保留新知识；提供 CLI、仪表板、MCP 与 Agent Skills。[源码](https://github.com/vostride/agent-qa)
 
 #### [shell 中使用 ChatGPT](https://github.com/TheR1D/shell_gpt)
 
